@@ -1,0 +1,66 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- The audit feed is transient; an advisory published mid-build must not fail it. -->
+    <WarningsNotAsErrors>NU1900;NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'"
+      >true</ContinuousIntegrationBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Authors>Tralys.Audio contributors</Authors>
+    <Company>Tralys</Company>
+    <Product>Tralys.Audio</Product>
+    <Copyright>Copyright (c) Tralys.Audio contributors</Copyright>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <IsPackable>false</IsPackable>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/tralys/Tralys.Audio</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/tralys/Tralys.Audio</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>audio;mixer;mp3;wav;gamedev;nativeaot;zero-allocation</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IsPackable)' == 'true'">
+    <None
+      Include="$(MSBuildThisFileDirectory)README.md"
+      Pack="true"
+      PackagePath="/"
+      Visible="false"
+    />
+    <None
+      Include="$(MSBuildThisFileDirectory)icon.png"
+      Pack="true"
+      PackagePath="/"
+      Visible="false"
+    />
+    <None
+      Include="$(MSBuildThisFileDirectory)LICENSE"
+      Pack="true"
+      PackagePath="/"
+      Visible="false"
+    />
+    <None
+      Include="$(MSBuildThisFileDirectory)THIRD-PARTY-NOTICES.md"
+      Pack="true"
+      PackagePath="/"
+      Visible="false"
+    />
+  </ItemGroup>
+</Project>

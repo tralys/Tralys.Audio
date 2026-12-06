@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tralys.Audio/Tralys.Audio.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Tralys.Audio.Tests/Tralys.Audio.Tests.csproj" />
+    <Project Path="tests/Tralys.Audio.Aot.Smoke/Tralys.Audio.Aot.Smoke.csproj" />
+  </Folder>
+</Solution>

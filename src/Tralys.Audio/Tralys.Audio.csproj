@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsAotCompatible>true</IsAotCompatible>
+    <IsTrimmable>true</IsTrimmable>
+    <NoWarn>$(NoWarn.Replace('CS1591', ''))</NoWarn>
+    <IsPackable>true</IsPackable>
+    <Description>A managed audio mixer with WAV and MP3 decoders: voices with fades, looping and an audible-voice cap, mixed to stereo float for any device a host opens. No native code.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tralys.Audio.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tralys.Audio/Tralys.Audio.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Vectors/**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
