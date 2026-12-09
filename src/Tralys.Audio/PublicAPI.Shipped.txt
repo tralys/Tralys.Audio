@@ -1,1 +1,42 @@
 #nullable enable
+override Tralys.Audio.VoiceHandle.GetHashCode() -> int
+static Tralys.Audio.AudioClip.Decode(System.ReadOnlySpan<byte> encoded) -> Tralys.Audio.AudioClip!
+static Tralys.Audio.VoiceHandle.operator !=(Tralys.Audio.VoiceHandle left, Tralys.Audio.VoiceHandle right) -> bool
+static Tralys.Audio.VoiceHandle.operator ==(Tralys.Audio.VoiceHandle left, Tralys.Audio.VoiceHandle right) -> bool
+Tralys.Audio.AudioClip
+Tralys.Audio.AudioClip.AudioClip(System.ReadOnlySpan<short> samples, int channels, int sampleRate) -> void
+Tralys.Audio.AudioClip.Channels.get -> int
+Tralys.Audio.AudioClip.FrameCount.get -> int
+Tralys.Audio.AudioClip.SampleRate.get -> int
+Tralys.Audio.AudioClip.Samples.get -> System.ReadOnlySpan<short>
+Tralys.Audio.AudioTrack
+Tralys.Audio.AudioTrack.AudioTrack(System.ReadOnlyMemory<byte> encoded) -> void
+Tralys.Audio.AudioTrack.Channels.get -> int
+Tralys.Audio.AudioTrack.SampleRate.get -> int
+Tralys.Audio.Mixer
+Tralys.Audio.Mixer.Advance(long frames) -> void
+Tralys.Audio.Mixer.FadeVolume(Tralys.Audio.VoiceHandle handle, float target, double seconds) -> void
+Tralys.Audio.Mixer.GetVolume(Tralys.Audio.VoiceHandle handle) -> float
+Tralys.Audio.Mixer.IsAlive(Tralys.Audio.VoiceHandle handle) -> bool
+Tralys.Audio.Mixer.Mix(System.Span<float> destination) -> void
+Tralys.Audio.Mixer.Mixer(int sampleRate, int voiceCapacity, int maxAudible, int streamCapacity) -> void
+Tralys.Audio.Mixer.Play(Tralys.Audio.AudioClip! clip, float volume = 1, bool loop = false) -> Tralys.Audio.VoiceHandle
+Tralys.Audio.Mixer.Play(Tralys.Audio.AudioTrack! track, float volume = 1, bool loop = false) -> Tralys.Audio.VoiceHandle
+Tralys.Audio.Mixer.PlayBackground(Tralys.Audio.AudioClip! clip, float volume = 1, bool loop = false) -> Tralys.Audio.VoiceHandle
+Tralys.Audio.Mixer.PlayBackground(Tralys.Audio.AudioTrack! track, float volume = 1, bool loop = false) -> Tralys.Audio.VoiceHandle
+Tralys.Audio.Mixer.SampleRate.get -> int
+Tralys.Audio.Mixer.SetVolume(Tralys.Audio.VoiceHandle handle, float volume) -> void
+Tralys.Audio.Mixer.Stop(Tralys.Audio.VoiceHandle handle) -> void
+Tralys.Audio.Mixer.StopAll() -> void
+Tralys.Audio.Mixer.VoiceCount.get -> int
+Tralys.Audio.Mp3Decoder
+Tralys.Audio.Mp3Decoder.Channels.get -> int
+Tralys.Audio.Mp3Decoder.Mp3Decoder(System.ReadOnlyMemory<byte> data) -> void
+Tralys.Audio.Mp3Decoder.ReadFrames(System.Span<short> destination) -> int
+Tralys.Audio.Mp3Decoder.Rewind() -> void
+Tralys.Audio.Mp3Decoder.SampleRate.get -> int
+Tralys.Audio.VoiceHandle
+Tralys.Audio.VoiceHandle.Equals(Tralys.Audio.VoiceHandle other) -> bool
+Tralys.Audio.VoiceHandle.VoiceHandle() -> void
+~override Tralys.Audio.VoiceHandle.Equals(object obj) -> bool
+~override Tralys.Audio.VoiceHandle.ToString() -> string
